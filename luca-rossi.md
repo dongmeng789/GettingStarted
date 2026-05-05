@@ -11,3 +11,5 @@ That’s me 👋 I built [Tolaria](http://tolaria.md/) and I run [Refactoring](h
 I built Tolaria to manage my own knowledge base of over 10,000 notes, accumulated in over 6 years of content creation.
 
 When I am not writing about software and productivity, I am improving Tolaria and the tools that support my workflow.
+
+作者是Luca Rossi
