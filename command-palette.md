@@ -5,7 +5,7 @@ onboarding: 9
 ---
 # Command Palette
 
-One of [[tolaria-principles]] is being keyboard-first. Almost everything has shortcuts.
+One of [[principles]] is being keyboard-first. Almost everything has shortcuts.
 
 You can discover shortcuts from the mac menu and from tooltips on buttons.
 

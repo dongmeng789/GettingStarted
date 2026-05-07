@@ -37,7 +37,7 @@ A vault of files works very well with AI agents, but you are free to use whateve
 
 ### ⌨️ Keyboard-first
 
-Tolaria is designed for power-users who want to use keyboard as much as possible. A lot of how we designed [[tolaria-editor]] and [[command-palette]] is based on this.
+Tolaria is designed for power-users who want to use keyboard as much as possible. A lot of how we designed [[editor]] and [[command-palette]] is based on this.
 
 ### 💪 Built from real use
 
