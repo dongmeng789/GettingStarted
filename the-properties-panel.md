@@ -2,6 +2,10 @@
 type: Note
 related_to: "[[tolaria]]"
 onboarding: 5
+Date: 2026-05-09
+belongs_to:
+  - "[[get-familiar-with-tolaria]]"
+  - "[[测试project]]"
 ---
 # Properties Panel
 
